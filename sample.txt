@@ -1,0 +1,3 @@
+Natural Language Processing is a branch of Artificial Intelligence.
+It enables computers to understand, interpret, and generate human language.
+Python is widely used for NLP applications.
